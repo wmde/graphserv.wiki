@@ -8,3 +8,4 @@
 * switch to syslog
 * .deb packaging
 * puppetization
+* document/improve makefile params
