@@ -11,3 +11,4 @@
 * puppetization
 * document/improve makefile params
 * update documentation: explain which wikis and namespaces are carried, how often data is updated, hostmap, etc
+* debug problem with 'hanging' cores. possible problem with libevent code?
