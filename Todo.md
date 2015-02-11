@@ -11,5 +11,5 @@
 * puppetization
 * document/improve makefile params
 * update documentation: explain which wikis and namespaces are carried, how often data is updated, hostmap, etc
-* debug problem with 'hanging' cores. possible problem with libevent code?
+* ~~debug problem with 'hanging' cores. possible problem with libevent code?~~ [fixed](https://github.com/wmde/graphserv/commit/0311a6afc053915a5986d1b6ef5be12c47eae64b)
 * catcycle & cgstat: move to separate labs tool, set link in catgraph tool description
