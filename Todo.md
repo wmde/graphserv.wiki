@@ -1,6 +1,6 @@
-* graphcare: implement 'long-running mode' in addition to cronjob-style execution
-* graphcare: continuous updates
-* graphcare: start from /etc/init.d? (something other than user cron)
+* graphcare: implement 'long-running mode' in addition to cronjob-style execution -> https://phabricator.wikimedia.org/T105464
+* graphcare: continuous updates -> https://phabricator.wikimedia.org/T105465
+* graphcare: start from /etc/init.d? (something other than user cron) -> https://phabricator.wikimedia.org/T105467
 * ~~graphcare: lockfile~~ Done
 * ~~replace select loop with libevent~~ Done
 * ~~cgstat web status app~~ [Done](http://tools.wmflabs.org/cgstat/)
